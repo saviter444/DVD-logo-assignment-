@@ -1,0 +1,39 @@
+  body{
+    margin:0;
+    overflow:hidden;
+    background:#111;
+  }
+
+  .logo{
+    position:fixed;
+    width:120px;
+    height:60px;
+    border-radius:999px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-weight:bold;
+    font-size:2rem;
+    font-family:Arial, sans-serif;
+    font-style:italic;
+
+    background:linear-gradient(
+      135deg,
+      #00d4ff,
+      #0066ff,
+      #001eff
+    );
+
+    box-shadow:
+      0 0 5px rgba(0,212,255,0.9),
+      0 0 12px rgba(0,212,255,0.8),
+      0 0 25px rgba(0,212,255,0.6),
+      0 0 40px rgba(0,212,255,0.4);
+
+    transition:
+      background 0.8s ease,
+      box-shadow 0.8s ease;
+
+    will-change:transform;
+  }
